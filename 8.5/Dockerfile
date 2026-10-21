@@ -54,7 +54,7 @@ COPY php.ini /etc/php/${PHP_VERSION}/cli/php.ini
 COPY apcu.ini /etc/php/${PHP_VERSION}/mods-available/apcu.ini
 
 # Install composer
-ARG COMPOSER_VERSION=2.9.5
+ARG COMPOSER_VERSION=2.10.3
 ENV COMPOSER_VERSION=${COMPOSER_VERSION}
 RUN curl -L -s -o /usr/local/bin/composer https://getcomposer.org/download/$COMPOSER_VERSION/composer.phar \
     && chmod a+x /usr/local/bin/composer
