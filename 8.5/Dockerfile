@@ -53,6 +53,7 @@ COPY php.ini /etc/php/${PHP_VERSION}/fpm/php.ini
 COPY php.ini /etc/php/${PHP_VERSION}/cli/php.ini
 COPY apcu.ini /etc/php/${PHP_VERSION}/mods-available/apcu.ini
 
+
 # Install composer
 ARG COMPOSER_VERSION=2.10.3
 ENV COMPOSER_VERSION=${COMPOSER_VERSION}
