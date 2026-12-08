@@ -8,16 +8,16 @@ jobs:
     strategy:
       matrix:
         include:
-          - php_version: 8.5
+          - php_version: 8.6
             latest: true
-          - php_version: 8.4
+          - php_version: 8.5
             latest: false
-          - php_version: 8.3
+          - php_version: 8.4
             latest: false
     env:
       debian_version: trixie
-      postgresql_version: "18"
-      composer_version: "2.9.5"
+      postgresql_version: "19"
+      composer_version: "2.11.3"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

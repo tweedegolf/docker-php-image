@@ -2,7 +2,7 @@ ARG DEBIAN_VERSION=trixie
 FROM ghcr.io/tweedegolf/debian:${DEBIAN_VERSION}
 
 # Install postgresql client
-ARG POSTGRESQL_VERSION=18
+ARG POSTGRESQL_VERSION=19
 ENV POSTGRESQL_VERSION=${POSTGRESQL_VERSION}
 RUN install -d /usr/share/postgresql-common/pgdg \
     && curl -o /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc --fail https://www.postgresql.org/media/keys/ACCC4CF8.asc \
@@ -55,7 +55,7 @@ COPY apcu.ini /etc/php/${PHP_VERSION}/mods-available/apcu.ini
 
 
 # Install composer
-ARG COMPOSER_VERSION=2.10.3
+ARG COMPOSER_VERSION=2.11.3
 ENV COMPOSER_VERSION=${COMPOSER_VERSION}
 RUN curl -L -s -o /usr/local/bin/composer https://getcomposer.org/download/$COMPOSER_VERSION/composer.phar \
     && chmod a+x /usr/local/bin/composer
